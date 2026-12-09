@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Константин Васильев — Финансовые дашборды и презентации</title>
+<meta name="claude:search" content="Портфолио-лендинг финансового аналитика и дизайнера презентаций Константина Васильева. Услуги: интерактивные финансовые дашборды, investor pitch decks, финансовые презентации для руководства и инвесторов. Тёмная premium-тема с золотыми акцентами.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* plan: dark premium theme, gold accent #c4a35a, navy bg #0a0a16, Playfair Display headings, Inter body, single-column editorial layout */
+:root{--bg:#0a0a16;--bg2:#0f0f1e;--card:#131328;--card2:#1a1a32;--gold:#c4a35a;--gold2:#d4af37;--goldL:rgba(196,163,90,.10);--goldM:rgba(196,163,90,.22);--text:#e8e8e8;--text2:#9a9ab8;--text3:#6a6a88;--border:#252540;--green:#2ecc71;--radius:10px;--font-display:'Playfair Display',Georgia,serif;--font-body:'Inter',-apple-system,sans-serif;color-scheme:dark}
+*{margin:0;padding:0;box-sizing:border-box}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
+</style>
+
+<style>
+/* hero */
+.hero{min-height:85vh;display:flex;align-items:center;justify-content:center;padding:60px 24px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-40%;right:-20%;width:600px;height:600px;background:radial-gradient(circle,rgba(196,163,90,.06) 0%,transparent 70%);pointer-events:none}
+.hero-inner{max-width:720px;text-align:center}
+.hero-badge{display:inline-block;padding:5px 16px;border-radius:20px;font-size:.7rem;font-weight:600;color:var(--gold);background:var(--goldL);border:1px solid rgba(196,163,90,.18);margin-bottom:24px;letter-spacing:.03em}
+.hero h1{font-family:var(--font-display);font-size:clamp(2rem,5vw,3.2rem);font-weight:700;color:var(--text);line-height:1.15;margin-bottom:12px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero-sub{font-size:1.05rem;color:var(--text2);max-width:540px;margin:0 auto 32px;line-height:1.7}
+.hero-cta{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#0a0a16;font-weight:700;font-size:.88rem;border-radius:8px;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;font-family:var(--font-body);text-decoration:none}
+.hero-cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(196,163,90,.25);text-decoration:none}
+.hero-stats{display:flex;justify-content:center;gap:40px;margin-top:48px;padding-top:32px;border-top:1px solid var(--border)}
+.hero-stat .num{font-family:var(--font-display);font-size:1.6rem;font-weight:700;color:var(--gold)}.hero-stat .lbl{font-size:.68rem;color:var(--text3);margin-top:2px}
+</style>
+
+<style>
+/* sections */
+.section{padding:72px 24px;max-width:960px;margin:0 auto}
+.sec-label{font-size:.65rem;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.12em;margin-bottom:8px}
+.sec-heading{font-family:var(--font-display);font-size:clamp(1.5rem,3vw,2rem);font-weight:700;margin-bottom:8px;text-wrap:balance}
+.sec-desc{font-size:.92rem;color:var(--text2);max-width:560px;margin-bottom:36px;line-height:1.7}
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--border),transparent);margin:0 auto;max-width:960px}
+</style>
+
+<style>
+/* services */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.svc-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px 24px;transition:border-color .25s,transform .25s;position:relative}
+.svc-card:hover{border-color:rgba(196,163,90,.3);transform:translateY(-3px)}
+.svc-card.featured{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.svc-card.featured::after{content:'Популярное';position:absolute;top:12px;right:12px;font-size:.58rem;font-weight:700;color:#0a0a16;background:var(--gold);padding:2px 8px;border-radius:4px}
+.svc-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;margin-bottom:16px}
+.svc-card h3{font-size:1rem;font-weight:700;margin-bottom:6px}
+.svc-card .svc-desc{font-size:.78rem;color:var(--text2);margin-bottom:16px;line-height:1.6}
+.svc-price{font-family:var(--font-display);font-size:1.4rem;font-weight:700;color:var(--gold)}
+.svc-price span{font-size:.72rem;font-weight:400;color:var(--text3)}
+.svc-features{list-style:none;margin-top:14px;padding-top:14px;border-top:1px solid var(--border)}
+.svc-features li{font-size:.74rem;color:var(--text2);padding:4px 0;padding-left:18px;position:relative}
+.svc-features li::before{content:'✓';position:absolute;left:0;color:var(--gold);font-size:.7rem}
+</style>
+
+<style>
+/* portfolio */
+.port-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;transition:border-color .25s}
+.port-card:hover{border-color:rgba(196,163,90,.3)}
+.port-preview{background:var(--bg2);padding:20px;display:flex;align-items:center;justify-content:center;min-height:200px;position:relative;overflow:hidden}
+.port-preview-inner{background:var(--card2);border:1px solid var(--border);border-radius:8px;padding:16px;width:100%;max-width:400px}
+.port-mock-row{display:flex;gap:8px;margin-bottom:8px}
+.port-mock-kpi{flex:1;background:var(--bg2);border-radius:6px;padding:10px;text-align:center}
+.port-mock-kpi .pm-val{font-size:1rem;font-weight:700;color:var(--gold)}.port-mock-kpi .pm-lbl{font-size:.5rem;color:var(--text3)}
+.port-mock-chart{background:var(--bg2);border-radius:6px;height:60px;overflow:hidden;position:relative}
+.port-mock-chart svg{width:100%;height:100%}
+.port-info{padding:20px 24px}
+.port-info h3{font-size:.95rem;font-weight:700;margin-bottom:4px}
+.port-info .port-type{font-size:.68rem;color:var(--gold);font-weight:600;margin-bottom:8px}
+.port-info p{font-size:.78rem;color:var(--text2);line-height:1.6;margin-bottom:14px}
+.port-link{display:inline-flex;align-items:center;gap:8px;padding:10px 24px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#0a0a16;font-weight:700;font-size:.82rem;border-radius:7px;transition:transform .2s,box-shadow .2s;text-decoration:none}
+.port-link:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(196,163,90,.25);text-decoration:none}
+</style>
+
+<style>
+/* process */
+.process-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.proc-step{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:22px 18px;position:relative}
+.proc-num{font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--goldL);position:absolute;top:12px;right:16px;line-height:1}
+.proc-step h4{font-size:.85rem;font-weight:700;margin-bottom:6px;margin-top:4px}
+.proc-step p{font-size:.74rem;color:var(--text2);line-height:1.6}
+</style>
+
+<style>
+/* contact */
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media(max-width:640px){.contact-wrap{grid-template-columns:1fr}}
+.contact-info-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px 24px}
+.contact-info-card h3{font-family:var(--font-display);font-size:1.1rem;margin-bottom:14px}
+.ci-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border);font-size:.82rem}
+.ci-row:last-child{border-bottom:none}
+.ci-icon{width:32px;height:32px;border-radius:8px;background:var(--goldL);display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+.ci-row .ci-label{font-size:.68rem;color:var(--text3)}.ci-row .ci-val{font-weight:500}
+.contact-form{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px 24px}
+.contact-form h3{font-family:var(--font-display);font-size:1.1rem;margin-bottom:14px}
+.form-group{margin-bottom:14px}
+.form-group label{display:block;font-size:.72rem;font-weight:600;color:var(--text2);margin-bottom:5px}
+.form-group input,.form-group textarea,.form-group select{width:100%;padding:10px 12px;background:var(--bg2);border:1px solid var(--border);border-radius:7px;color:var(--text);font-family:var(--font-body);font-size:.82rem;outline:none;transition:border-color .2s}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--gold)}
+.form-group textarea{resize:vertical;min-height:80px}
+.form-group select option{background:var(--bg2);color:var(--text)}
+.form-submit{width:100%;padding:12px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#0a0a16;font-weight:700;font-size:.85rem;border:none;border-radius:7px;cursor:pointer;font-family:var(--font-body);transition:transform .2s}
+.form-submit:hover{transform:translateY(-1px)}
+.form-ok{display:none;text-align:center;padding:32px 16px}
+.form-ok.show{display:block}
+.form-ok h4{font-family:var(--font-display);font-size:1.1rem;color:var(--gold);margin-bottom:8px}
+.form-ok p{font-size:.82rem;color:var(--text2)}
+</style>
+
+<style>
+/* footer */
+.footer{text-align:center;padding:28px 24px;border-top:1px solid var(--border);font-size:.68rem;color:var(--text3)}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div class="hero-inner">
+<div class="hero-badge">Финансовая аналитика · Визуализация · Презентации</div>
+<h1>Превращаю финансовые данные в <em>решения</em></h1>
+<p class="hero-sub">Интерактивные дашборды, investor pitch decks и финансовые презентации для руководства, инвесторов и совета директоров</p>
+<a href="#contact" class="hero-cta">Обсудить проект →</a>
+<div class="hero-stats">
+<div class="hero-stat"><div class="num">50+</div><div class="lbl">проектов</div></div>
+<div class="hero-stat"><div class="num">3 дня</div><div class="lbl">средний срок</div></div>
+<div class="hero-stat"><div class="num">12</div><div class="lbl">отраслей</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section" id="services">
+<div class="sec-label">Услуги</div>
+<h2 class="sec-heading">Что я делаю</h2>
+<p class="sec-desc">Не просто красивые слайды — аналитика, структура, storytelling и визуализация, которые помогают принимать решения и привлекать инвестиции.</p>
+<div class="services-grid">
+
+<div class="svc-card">
+<div class="svc-icon" style="background:rgba(91,155,213,.12);color:#5b9bd5">📊</div>
+<h3>Финансовая презентация</h3>
+<p class="svc-desc">Для CEO, CFO, совета директоров. Квартальные и годовые отчёты, стратегические обзоры, board decks.</p>
+<div class="svc-price">от 6 000 ₽ <span>/ 10–15 слайдов</span></div>
+<ul class="svc-features">
+<li>Анализ и структурирование данных</li>
+<li>Выводные заголовки, не описательные</li>
+<li>Графики и визуализация метрик</li>
+<li>Формат: PPTX, PDF или HTML</li>
+</ul>
+</div>
+
+<div class="svc-card featured">
+<div class="svc-icon" style="background:var(--goldL);color:var(--gold)">🚀</div>
+<h3>Investor Pitch Deck</h3>
+<p class="svc-desc">Для привлечения инвестиций: от pre-seed до Series B. Инвестиционная логика, unit economics, financial storytelling.</p>
+<div class="svc-price">от 25 000 ₽ <span>/ 15–20 слайдов</span></div>
+<ul class="svc-features">
+<li>Инвестиционная структура deck</li>
+<li>Unit economics и traction</li>
+<li>Financial model highlights</li>
+<li>Адаптация под фонд / ангела</li>
+</ul>
+</div>
+
+<div class="svc-card">
+<div class="svc-icon" style="background:rgba(46,204,113,.12);color:#2ecc71">📈</div>
+<h3>Интерактивный дашборд</h3>
+<p class="svc-desc">Финансовый дашборд с drill-down, сценарным анализом, картами и визуализацией KPI. Работает в браузере.</p>
+<div class="svc-price">от 30 000 ₽ <span>/ под ключ</span></div>
+<ul class="svc-features">
+<li>KPI с раскрытием деталей</li>
+<li>Графики, воронки, карты</li>
+<li>Сценарный анализ base/up/down</li>
+<li>Standalone HTML — без серверов</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section" id="portfolio">
+<div class="sec-label">Портфолио</div>
+<h2 class="sec-heading">Примеры работ</h2>
+<p class="sec-desc">Каждый проект — не просто оформление, а финансовый анализ, интерпретация данных и визуальная история.</p>
+
+<div class="port-card">
+<div class="port-preview">
+<div class="port-preview-inner">
+<div class="port-mock-row">
+<div class="port-mock-kpi"><div class="pm-val">9 слайдов</div><div class="pm-lbl">Deck</div></div>
+<div class="port-mock-kpi"><div class="pm-val">₽1.14B</div><div class="pm-lbl">FY 2024E</div></div>
+<div class="port-mock-kpi"><div class="pm-val">3 сценария</div><div class="pm-lbl">Forecast</div></div>
+</div>
+<div class="port-mock-chart">
+<svg viewBox="0 0 400 60" preserveAspectRatio="none">
+<rect x="30" y="35" width="40" height="25" rx="3" fill="#3A3A5A"/>
+<rect x="90" y="25" width="40" height="35" rx="3" fill="#C4A35A"/>
+<rect x="150" y="30" width="40" height="30" rx="3" fill="#3A3A5A"/>
+<rect x="210" y="18" width="40" height="42" rx="3" fill="#C4A35A"/>
+<rect x="270" y="10" width="40" height="50" rx="3" fill="#C4A35A"/>
+<rect x="330" y="22" width="40" height="38" rx="3" fill="#2ECC71"/>
+</svg>
+</div>
+</div>
+</div>
+<div class="port-info">
+<div class="port-type">Финансовая презентация</div>
+<h3>Производственный холдинг — Финансовый обзор 9М 2024</h3>
+<p>Презентация из 9 слайдов: executive summary, динамика выручки, рентабельность, региональная структура, юнит-экономика, cash flow, сценарный анализ и ключевые выводы.</p>
+<a href="https://claude.ai/artifact/EFyEC3iPGg7gQum97Umo1z" target="_blank" class="port-link">Открыть презентацию →</a>
+</div>
+</div>
+
+<div class="port-card" style="margin-top:16px;">
+<div class="port-preview">
+<div class="port-preview-inner">
+<div class="port-mock-row">
+<div class="port-mock-kpi"><div class="pm-val">$5M</div><div class="pm-lbl">Series A</div></div>
+<div class="port-mock-kpi"><div class="pm-val">$2.4M ARR</div><div class="pm-lbl">180% YoY</div></div>
+<div class="port-mock-kpi"><div class="pm-val">17 slides</div><div class="pm-lbl">Full Deck</div></div>
+</div>
+<div class="port-mock-chart">
+<svg viewBox="0 0 400 60" preserveAspectRatio="none">
+<defs><linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3B82F6" stop-opacity=".3"/><stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 50 Q60 45,120 38 T240 25 T360 12 T400 8 L400 60 L0 60Z" fill="url(#pg)"/>
+<path d="M0 50 Q60 45,120 38 T240 25 T360 12 T400 8" fill="none" stroke="#3B82F6" stroke-width="2"/>
+</svg>
+</div>
+</div>
+</div>
+<div class="port-info">
+<div class="port-type">Investor Pitch Deck</div>
+<h3>DataFlow AI — Series A Pitch Deck</h3>
+<p>Полноформатный investor pitch deck из 17 слайдов для AI-стартапа: проблема, решение, рынок, продукт, бизнес-модель, трекшн, юнит-экономика, GTM, конкуренция, финансы, прогноз, команда, инвестиционный раунд.</p>
+<a href="https://claude.ai/artifact/DWLHUmLvXKTVjQFLuatkRg" target="_blank" class="port-link">Открыть pitch deck →</a>
+</div>
+</div>
+
+<div class="port-card" style="margin-top:16px;">
+<div class="port-preview">
+<div class="port-preview-inner">
+<div class="port-mock-row">
+<div class="port-mock-kpi"><div class="pm-val">₽856M</div><div class="pm-lbl">Revenue</div></div>
+<div class="port-mock-kpi"><div class="pm-val">65.2%</div><div class="pm-lbl">Gross Margin</div></div>
+<div class="port-mock-kpi"><div class="pm-val">₽198M</div><div class="pm-lbl">EBITDA</div></div>
+</div>
+<div class="port-mock-chart">
+<svg viewBox="0 0 400 60" preserveAspectRatio="none">
+<defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#c4a35a" stop-opacity=".3"/><stop offset="100%" stop-color="#c4a35a" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 45 Q50 40,80 35 T160 25 T240 20 T320 12 T400 8 L400 60 L0 60Z" fill="url(#cg)"/>
+<path d="M0 45 Q50 40,80 35 T160 25 T240 20 T320 12 T400 8" fill="none" stroke="#c4a35a" stroke-width="2"/>
+</svg>
+</div>
+</div>
+</div>
+<div class="port-info">
+<div class="port-type">Интерактивный финансовый дашборд</div>
+<h3>Производственный холдинг — Executive Dashboard</h3>
+<p>Интерактивный дашборд с 25+ KPI, drill-down аналитикой, региональной картой России, сценарным анализом и визуализацией P&L, Cash Flow, Unit Economics. Демонстрационный проект на основе публичных данных.</p>
+<a href="https://claude.ai/artifact/WwbtFcEs7UdskyrJzVbr3q" target="_blank" class="port-link">Открыть дашборд →</a>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section">
+<div class="sec-label">Процесс</div>
+<h2 class="sec-heading">Как я работаю</h2>
+<p class="sec-desc">От сырых данных до готового продукта — обычно за 3–5 рабочих дней.</p>
+<div class="process-grid">
+<div class="proc-step">
+<div class="proc-num">01</div>
+<h4>Бриф и данные</h4>
+<p>Получаю исходные данные, определяю цель, аудиторию и формат. Если данных не хватает — формирую список вопросов.</p>
+</div>
+<div class="proc-step">
+<div class="proc-num">02</div>
+<h4>Анализ</h4>
+<p>Нахожу ключевые драйверы, тренды, риски и инвестиционные аргументы. Формулирую выводы, а не пересказываю цифры.</p>
+</div>
+<div class="proc-step">
+<div class="proc-num">03</div>
+<h4>Структура</h4>
+<p>Строю логику подачи: storyline, слайды, визуализации. Каждый элемент работает на главный вывод.</p>
+</div>
+<div class="proc-step">
+<div class="proc-num">04</div>
+<h4>Сдача</h4>
+<p>Готовый продукт в нужном формате. Одна итерация правок включена в стоимость.</p>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section" id="about">
+<div class="sec-label">Обо мне</div>
+<h2 class="sec-heading">Константин Васильев</h2>
+<p class="sec-desc" style="max-width:640px">Специализируюсь на пересечении финансового анализа и визуальной коммуникации. Помогаю компаниям и стартапам превращать финансовые данные в убедительные материалы для инвесторов, руководства и стратегических партнёров.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px">
+<span style="padding:5px 12px;border-radius:6px;font-size:.72rem;background:var(--goldL);color:var(--gold);border:1px solid rgba(196,163,90,.15)">Финансовый анализ</span>
+<span style="padding:5px 12px;border-radius:6px;font-size:.72rem;background:var(--goldL);color:var(--gold);border:1px solid rgba(196,163,90,.15)">Investor Relations</span>
+<span style="padding:5px 12px;border-radius:6px;font-size:.72rem;background:var(--goldL);color:var(--gold);border:1px solid rgba(196,163,90,.15)">Data Storytelling</span>
+<span style="padding:5px 12px;border-radius:6px;font-size:.72rem;background:var(--goldL);color:var(--gold);border:1px solid rgba(196,163,90,.15)">Pitch Decks</span>
+<span style="padding:5px 12px;border-radius:6px;font-size:.72rem;background:var(--goldL);color:var(--gold);border:1px solid rgba(196,163,90,.15)">Дашборды</span>
+<span style="padding:5px 12px;border-radius:6px;font-size:.72rem;background:var(--goldL);color:var(--gold);border:1px solid rgba(196,163,90,.15)">Оценка бизнеса</span>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section class="section" id="contact">
+<div class="sec-label">Контакт</div>
+<h2 class="sec-heading">Обсудить проект</h2>
+<p class="sec-desc">Опишите задачу — отвечу в течение дня с оценкой сроков и стоимости.</p>
+
+<div class="contact-wrap">
+<div class="contact-info-card">
+<h3>Контакты</h3>
+<div class="ci-row">
+<div class="ci-icon">✉</div>
+<div><div class="ci-label">Email</div><div class="ci-val"><a href="mailto:vasiiilev.k@gmail.com">vasiiilev.k@gmail.com</a></div></div>
+</div>
+<div class="ci-row">
+<div class="ci-icon">⏱</div>
+<div><div class="ci-label">Время ответа</div><div class="ci-val">В течение 24 часов</div></div>
+</div>
+<div class="ci-row">
+<div class="ci-icon">🌍</div>
+<div><div class="ci-label">Работаю</div><div class="ci-val">Удалённо, любой часовой пояс</div></div>
+</div>
+<div class="ci-row">
+<div class="ci-icon">💬</div>
+<div><div class="ci-label">Языки</div><div class="ci-val">Русский · English</div></div>
+</div>
+</div>
+
+<div class="contact-form" id="contactForm">
+<h3>Быстрая заявка</h3>
+<form id="leadForm" action="https://formsubmit.co/vasiiilev.k@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Новая заявка с портфолио">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_next" value="https://claude.ai/artifact/5b6XFeLWheZJVYYynyzwjb">
+<input type="hidden" name="_template" value="box">
+<div class="form-group"><label for="fname">Имя</label><input type="text" name="name" id="fname" placeholder="Как к вам обращаться" required></div>
+<div class="form-group"><label for="femail">Email</label><input type="email" name="email" id="femail" placeholder="Ваш email" required></div>
+<div class="form-group"><label for="fservice">Услуга</label>
+<select name="service" id="fservice"><option value="">Выберите</option><option>Финансовая презентация</option><option>Investor Pitch Deck</option><option>Интерактивный дашборд</option><option>Полный пакет</option><option>Другое</option></select></div>
+<div class="form-group"><label for="fmsg">Описание задачи</label><textarea name="message" id="fmsg" placeholder="Расскажите кратко о проекте: какие данные есть, кто аудитория, какой формат нужен"></textarea></div>
+<button type="submit" class="form-submit">Отправить заявку</button>
+</form>
+</div>
+</div>
+</section>
+
+<div class="footer">© 2026 Константин Васильев · Финансовые дашборды и презентации</div>
+
+<script>
+
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+a.addEventListener('click',function(e){
+var t=document.querySelector(this.getAttribute('href'));
+if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}
+});
+});
+</script>
+</body>
+</html>
